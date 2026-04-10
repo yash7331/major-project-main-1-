@@ -1,0 +1,40 @@
+{
+  "model_type": "LSTM (PyTorch)",
+  "architecture": "LSTM(12\u219264\u00d72) \u2192 FC(64\u219232) \u2192 ReLU \u2192 FC(32\u21921)",
+  "input_size": 12,
+  "hidden_size": 64,
+  "num_layers": 2,
+  "dropout": 0.2,
+  "seq_length": 30,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "epochs_trained": 50,
+  "features": [
+    "price",
+    "discount",
+    "rating",
+    "seasonality_index",
+    "promotion_flag",
+    "holiday_flag",
+    "day_of_week",
+    "month",
+    "lag_demand_1",
+    "lag_demand_7",
+    "rolling_mean_7",
+    "rolling_mean_30"
+  ],
+  "metrics": {
+    "mae": 16.7217,
+    "rmse": 27.3673,
+    "mape": 8.29,
+    "accuracy": 91.71
+  },
+  "training_info": {
+    "total_products": 1351,
+    "training_products": 200,
+    "total_demand_records": 493115,
+    "train_samples": 46900,
+    "val_samples": 10050,
+    "test_samples": 10050
+  }
+}

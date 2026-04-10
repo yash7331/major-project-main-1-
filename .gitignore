@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Model / training artifacts that can be regenerated
+*.pth
+*.pkl
+
+# Optional generated charts and outputs
+correlation_heatmap.png
+dataset_features.png
+demand_distribution_exact.png
+evaluation_metrics_exact.png
+model_evaluation.png
